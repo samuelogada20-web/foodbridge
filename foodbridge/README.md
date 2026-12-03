@@ -18,4 +18,4 @@ Open `index.html` in any browser. No build step, no dependencies.
 - `app.js` state, rendering, and events (all user text is escaped)
 
 ## Next steps for production
-Add a backend (Node + PostgreSQL), user accounts, maps and geolocation, SMS alerts, and verified partner organisations.
+Add a backend (Node + PostgreSQL), user accounts, maps and geolocation, SMS alerts, and verified partner organisations
